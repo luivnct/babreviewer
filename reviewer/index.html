@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BABREVIEWER — Learn. Practice. Achieve.</title>
+  <meta name="description" content="BABREVIEWER is an interactive study reviewer, practice quiz, formal examination, and 2D mascot companion platform for Basic Circuit Analysis and Soldering &amp; Desoldering Techniques." />
+  <link rel="stylesheet" href="themes.css" />
+  <link rel="stylesheet" href="main.css" />
+  <link rel="stylesheet" href="components.css" />
+  <link rel="stylesheet" href="reviewer.css" />
+  <link rel="stylesheet" href="quiz.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div id="app-shell" class="app-shell">
+    <!-- Mobile Header -->
+    <header id="mobile-header" class="mobile-header" aria-label="Mobile Navigation">
+      <button id="mobile-menu-btn" class="icon-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a href="#/landing" class="brand-compact" data-route="landing">
+        <span class="brand-badge">B</span>
+        <span class="brand-name">BABREVIEWER</span>
+      </a>
+      <button id="mobile-theme-btn" class="icon-btn" type="button" aria-label="Toggle color theme">
+        <span class="theme-icon-slot"></span>
+      </button>
+    </header>
+
+    <!-- Sidebar Overlay (Mobile) -->
+    <div id="sidebar-overlay" class="sidebar-overlay" hidden></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-top">
+        <a href="#/dashboard" class="brand" id="sidebar-brand">
+          <div class="brand-badge" aria-hidden="true">B</div>
+          <div class="brand-text">
+            <span class="brand-name">BABREVIEWER</span>
+            <span class="brand-tagline">Learn. Practice. Achieve.</span>
+          </div>
+        </a>
+        <button id="sidebar-close-btn" class="icon-btn mobile-only" type="button" aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- User Mini Card (shown when logged in) -->
+      <div id="sidebar-user-card" class="sidebar-user-card" hidden>
+        <div class="user-avatar-sm" id="sidebar-avatar">U</div>
+        <div class="user-meta-sm">
+          <div class="user-name-sm" id="sidebar-username">Student</div>
+          <div class="user-level-sm" id="sidebar-level">Level 1 · 0 XP</div>
+        </div>
+      </div>
+
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="Main Menu">
+        <!-- Populated dynamically by router/app -->
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="theme-toggle-btn" class="btn btn-ghost btn-sm btn-full" type="button">
+          <span class="theme-icon-slot" aria-hidden="true"></span>
+          <span id="theme-toggle-label">Dark Mode</span>
+        </button>
+        <button id="sidebar-logout-btn" class="btn btn-outline-danger btn-sm btn-full" type="button" hidden>
+          Log Out
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div id="page-container" class="page-container">
+        <!-- Views rendered here -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Toast / Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modal Container -->
+  <div id="modal-root" class="modal-root" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <h2 id="modal-title" class="modal-title"></h2>
+        <button id="modal-close-btn" class="icon-btn" type="button" aria-label="Close modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Scripts (ordered by dependency, works over both HTTP and file://) -->
+  <script defer src="utils.js"></script>
+  <script defer src="storage.js"></script>
+  <script defer src="module1-content.js"></script>
+  <script defer src="module2-content.js"></script>
+  <script defer src="achievements-data.js"></script>
+  <script defer src="question-bank.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="auth.js"></script>
+  <script defer src="user.js"></script>
+  <script defer src="mascot.js"></script>
+  <script defer src="rewards.js"></script>
+  <script defer src="achievements.js"></script>
+  <script defer src="questions.js"></script>
+  <script defer src="dashboard.js"></script>
+  <script defer src="reviewer.js"></script>
+  <script defer src="quiz.js"></script>
+  <script defer src="examination.js"></script>
+  <script defer src="results.js"></script>
+  <script defer src="progress.js"></script>
+  <script defer src="settings.js"></script>
+  <script defer src="router.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>

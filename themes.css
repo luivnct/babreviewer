@@ -1,0 +1,98 @@
+/* =========================================================
+   BABREVIEWER — Theme Variables (Light & Dark Mode)
+   ========================================================= */
+
+:root,
+[data-theme="light"] {
+  --bg-page: #fbf9f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3efe6;
+  --bg-muted: #ebe5d8;
+  --bg-sidebar: #f6f3ec;
+
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  --border-color: #e2ddd3;
+  --border-strong: #cbd5e1;
+
+  --accent: #3b6e9c;
+  --accent-hover: #2d577d;
+  --accent-soft: #e8f0f8;
+  --accent-text: #23496b;
+
+  --success: #15803d;
+  --success-bg: #dcfce7;
+  --success-border: #86efac;
+
+  --warning: #b45309;
+  --warning-bg: #fef3c7;
+  --warning-border: #fcd34d;
+
+  --danger: #b91c1c;
+  --danger-bg: #fee2e2;
+  --danger-border: #fca5a5;
+
+  --info: #1d4ed8;
+  --info-bg: #dbeafe;
+  --info-border: #93c5fd;
+
+  --highlight-bg: #fef08a;
+  --highlight-text: #1e293b;
+
+  --shadow-sm: 0 1px 3px rgba(30, 41, 59, 0.06);
+  --shadow-md: 0 4px 14px rgba(30, 41, 59, 0.08);
+  --shadow-lg: 0 12px 30px rgba(30, 41, 59, 0.12);
+
+  --mascot-bubble-bg: #ffffff;
+  --mascot-bubble-border: #cbd5e1;
+}
+
+[data-theme="dark"] {
+  --bg-page: #0f172a;
+  --bg-surface: #1e293b;
+  --bg-subtle: #263348;
+  --bg-muted: #334155;
+  --bg-sidebar: #162032;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-inverse: #0f172a;
+
+  --border-color: #334155;
+  --border-strong: #475569;
+
+  --accent: #60a5fa;
+  --accent-hover: #3b82f6;
+  --accent-soft: rgba(96, 165, 250, 0.14);
+  --accent-text: #93c5fd;
+
+  --success: #4ade80;
+  --success-bg: rgba(34, 197, 94, 0.15);
+  --success-border: rgba(74, 222, 128, 0.4);
+
+  --warning: #fbbf24;
+  --warning-bg: rgba(245, 158, 11, 0.15);
+  --warning-border: rgba(251, 191, 36, 0.4);
+
+  --danger: #f87171;
+  --danger-bg: rgba(239, 68, 68, 0.15);
+  --danger-border: rgba(248, 113, 113, 0.4);
+
+  --info: #60a5fa;
+  --info-bg: rgba(59, 130, 246, 0.15);
+  --info-border: rgba(96, 165, 250, 0.4);
+
+  --highlight-bg: rgba(250, 204, 21, 0.25);
+  --highlight-text: #fef08a;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.45);
+
+  --mascot-bubble-bg: #263348;
+  --mascot-bubble-border: #475569;
+}

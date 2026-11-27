@@ -1,0 +1,227 @@
+/* =========================================================
+   BABREVIEWER — Reviewer Notes & Callouts
+   ========================================================= */
+
+.reviewer-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.topic-list-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 1rem;
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+}
+
+.topic-nav-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 0.55rem 0.65rem;
+  margin-bottom: 0.25rem;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 0.87rem;
+  cursor: pointer;
+}
+
+.topic-nav-item:hover {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.topic-nav-item.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-text);
+  font-weight: 700;
+}
+
+.topic-status-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--border-strong);
+  flex-shrink: 0;
+  margin-top: 2px;
+  display: grid;
+  place-items: center;
+  font-size: 0.7rem;
+}
+
+.topic-status-dot.done {
+  background: var(--success);
+  border-color: var(--success);
+  color: #ffffff;
+}
+
+.reviewer-article {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 1.65rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.source-ref-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+/* Keyword Highlighting */
+.kw {
+  background: var(--highlight-bg);
+  color: var(--highlight-text);
+  padding: 0.05rem 0.3rem;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+/* Visually Distinct Reviewer Callout Boxes */
+.callout {
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  margin: 1rem 0;
+  border: 1px solid var(--border-color);
+  border-left-width: 5px;
+  background: var(--bg-subtle);
+}
+
+.callout-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.45rem;
+}
+
+.callout-important {
+  border-left-color: var(--accent);
+  background: var(--accent-soft);
+}
+.callout-important .callout-label { color: var(--accent-text); }
+
+.callout-remember {
+  border-left-color: #7c3aed;
+  background: rgba(124, 58, 237, 0.08);
+}
+.callout-remember .callout-label { color: #7c3aed; }
+[data-theme="dark"] .callout-remember .callout-label { color: #c4b5fd; }
+
+.callout-formula {
+  border-left-color: var(--info);
+  background: var(--info-bg);
+}
+.callout-formula .callout-label { color: var(--info); }
+
+.callout-example {
+  border-left-color: var(--success);
+  background: var(--success-bg);
+}
+.callout-example .callout-label { color: var(--success); }
+
+.callout-steps {
+  border-left-color: #0d9488;
+  background: rgba(13, 148, 136, 0.08);
+}
+.callout-steps .callout-label { color: #0f766e; }
+[data-theme="dark"] .callout-steps .callout-label { color: #5eead4; }
+
+.callout-safety {
+  border-left-color: var(--danger);
+  background: var(--danger-bg);
+}
+.callout-safety .callout-label { color: var(--danger); }
+
+.callout-source-note {
+  border-left-color: var(--warning);
+  background: var(--warning-bg);
+}
+.callout-source-note .callout-label { color: var(--warning); }
+
+.formula-box {
+  font-family: "JetBrains Mono", Consolas, monospace;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 0.65rem 0.9rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  margin: 0.4rem 0;
+  color: var(--text-primary);
+  display: inline-block;
+}
+
+.keyword-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.65rem 0 1rem;
+}
+
+.keyword-chip {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.step-list {
+  margin: 0.4rem 0 0;
+  padding-left: 1.3rem;
+}
+
+.step-list li {
+  margin-bottom: 0.35rem;
+  color: var(--text-primary);
+}
+
+/* Print-friendly Reviewer */
+@media print {
+  .sidebar,
+  .mobile-header,
+  .topic-list-panel,
+  .reviewer-actions,
+  .mascot-widget,
+  .toast-container {
+    display: none !important;
+  }
+
+  .main-content {
+    padding: 0 !important;
+  }
+
+  .reviewer-layout {
+    grid-template-columns: 1fr !important;
+  }
+
+  .reviewer-article {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+}
